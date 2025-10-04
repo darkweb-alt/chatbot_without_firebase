@@ -1,0 +1,5 @@
+{
+  "name": "SREC Connect",
+  "description": "A social media platform for students of SREC college to connect, share thoughts, and stay updated on college events. Login is restricted to students with an @srec.ac.in email address.",
+  "requestFramePermissions": []
+}
